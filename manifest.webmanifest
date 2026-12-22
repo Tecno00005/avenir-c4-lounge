@@ -1,0 +1,12 @@
+{
+  "name": "AVENIR",
+  "short_name": "AVENIR",
+  "description": "Launcher automotivo premium para o Citroën C4 Lounge 2017 (protótipo web)",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#080A0E",
+  "theme_color": "#080A0E",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
