@@ -1,1 +1,0 @@
-import{f as e,r as t,t as n}from"./GuidanceSheet-CdRDovul.js";import{n as r,r as i}from"./navigation-DeMattP4.js";import{r as a}from"./index-BjNjjFBW.js";var o=a();function s({entry:a,onClose:s}){let c=i(e=>e.destination),l=c?e(a.id,c):null;return o.jsx(n,{entry:a,handover:l&&c?{name:c.name,go:()=>{l&&t(a,l)&&r.stopNavigation()}}:null,onClose:s})}export{s as default};

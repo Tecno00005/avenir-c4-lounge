@@ -1,7 +1,7 @@
 {
-  "name": "AVENIR",
-  "short_name": "AVENIR",
-  "description": "Launcher automotivo premium para o Citroën C4 Lounge 2017 (protótipo web)",
+  "name": "CarMotion",
+  "short_name": "CarMotion",
+  "description": "A tela de bordo do Citroën C4 Lounge 2017, com mapa, música, viagens e as leituras do carro",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",

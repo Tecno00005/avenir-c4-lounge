@@ -1,1 +1,0 @@
-import{g as e}from"./index-BjNjjFBW.js";import{Mt as t,ln as n}from"./App-DQZnakUs.js";var r=e(()=>({tab:`reader`}));function i(){r.setState({tab:`reader`}),t.setState({category:`vehicle`}),n.getState().navigate(`settings`)}export{r as n,i as t};

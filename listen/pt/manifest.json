@@ -1,0 +1,108 @@
+{
+ "format": 1,
+ "model": "vosk-model-small-pt-0.3",
+ "version": "e3f53f525357",
+ "license": "Apache-2.0",
+ "size": 53552688,
+ "packed": 32717250,
+ "files": [
+  {
+   "name": "final.mdl",
+   "path": "final.mdl.bin",
+   "size": 13549849,
+   "packed": 12363149,
+   "sha256": "18eaf2edf485d5256b1ced27d06891ea78c193ae0c6b2251ddd02f24e036d6ca"
+  },
+  {
+   "name": "Gr.fst",
+   "path": "Gr.fst.bin",
+   "size": 16007119,
+   "packed": 9119436,
+   "sha256": "45ba4f3d3d3ed8c5cce643229c5bf31c962d8a58675d49557a9931dae2c3949d"
+  },
+  {
+   "name": "HCLr.fst",
+   "path": "HCLr.fst.bin",
+   "size": 15510922,
+   "packed": 3124995,
+   "sha256": "acde6388e8a9b9aaf9ad156eeb171889171a3b4459cc07f74582ff17c55830d5"
+  },
+  {
+   "name": "ivector/final.dubm",
+   "path": "ivector/final.dubm.bin",
+   "size": 168048,
+   "packed": 153508,
+   "sha256": "bb8de2030b26c862bb2ce5e7db4fbe9d6d4e2073cfad30892b42399ed4c3343b"
+  },
+  {
+   "name": "ivector/final.ie",
+   "path": "ivector/final.ie.bin",
+   "size": 8288887,
+   "packed": 7932776,
+   "sha256": "2478be89f537f8167ef8aa66891a71d09aebba67daa92034292bd1d0040ae961"
+  },
+  {
+   "name": "ivector/final.mat",
+   "path": "ivector/final.mat.bin",
+   "size": 22575,
+   "packed": 21329,
+   "sha256": "e8a9e1347fd89ded59ffb1ff5da9c211834bdbf57a2756329c043c29e15a746c"
+  },
+  {
+   "name": "ivector/global_cmvn.stats",
+   "path": "ivector/global_cmvn.stats.bin",
+   "size": 547,
+   "packed": 263,
+   "sha256": "ecbcfe92ae6499aef065d4641625187e13bb36a4de73c68f02b23cb4b5ff0e7f"
+  },
+  {
+   "name": "ivector/online_cmvn.conf",
+   "path": "ivector/online_cmvn.conf.bin",
+   "size": 95,
+   "packed": 100,
+   "sha256": "381a71d3d4eab4424f3f9ab5b522158707b22b130768d837c7c93345a16d5b81"
+  },
+  {
+   "name": "ivector/splice.conf",
+   "path": "ivector/splice.conf.bin",
+   "size": 35,
+   "packed": 45,
+   "sha256": "2c7c588ce0012299641c8986b6dea50a2a474caa83edd8c2eaccda3cfcb264e1"
+  },
+  {
+   "name": "mfcc.conf",
+   "path": "mfcc.conf.bin",
+   "size": 153,
+   "packed": 119,
+   "sha256": "78f8ab78c0d9e6b05107202c18dec96c0597341a5c5b3bf42ea5959c1ab58e8b"
+  },
+  {
+   "name": "phones.txt",
+   "path": "phones.txt.bin",
+   "size": 1923,
+   "packed": 899,
+   "sha256": "40ff0568482da0d539c0ab2bdc7d92c5a6d56bf8ca99764f57ca9d49a78e8183"
+  },
+  {
+   "name": "word_boundary.int",
+   "path": "word_boundary.int.bin",
+   "size": 2481,
+   "packed": 581,
+   "sha256": "4418449592200ab1e720809d70871f1fbb39a8a03e7435951bb60e4fb681d2cf"
+  },
+  {
+   "name": "disambig_tid.int",
+   "path": "disambig_tid.int.bin",
+   "size": 54,
+   "packed": 50,
+   "sha256": "50a75c7ad5e207897ffbeb3d88e293198d34cc6a5081c7be681b7a286cd45a70"
+  }
+ ],
+ "words": {
+  "name": "words",
+  "path": "words.bin",
+  "size": 1303740,
+  "packed": 468423,
+  "sha256": "e6b0b8e6328da231db9435ac4a176a31d497ebc0642e5bdc5d37c7084eb78a66"
+ }
+}
