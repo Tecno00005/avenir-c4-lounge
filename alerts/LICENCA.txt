@@ -1,0 +1,17 @@
+Alertas da via do AVENIR (gerado em 2026-12-22 por tools/alerts/build-alerts.ts)
+
+Este banco de dados deriva de duas fontes e é distribuído sob a mesma licença da primeira (ODbL 1.0).
+
+1. OpenStreetMap, dados de 2026-05-31 a 2026-12-22
+   © colaboradores do OpenStreetMap
+   Open Database License 1.0: https://opendatacommons.org/licenses/odbl/1-0/
+   https://www.openstreetmap.org/copyright
+
+2. ANTT, Dados Abertos: conjuntos Radar (2026-11-03) e Praça de Pedágio (2026-11-03)
+   Agência Nacional de Transportes Terrestres
+   Creative Commons Atribuição (CC BY): https://creativecommons.org/licenses/by/4.0/deed.pt-br
+   https://dados.antt.gov.br
+
+Mudanças: sentido fiscalizado calculado a partir do desenho das vias e da quilometragem, pontos
+repetidos juntados, coordenadas arredondadas para 0,00001 grau.
+Os dados podem faltar ou estar desatualizados. A sinalização da via é a que vale.
