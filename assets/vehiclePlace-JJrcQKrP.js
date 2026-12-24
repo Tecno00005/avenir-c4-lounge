@@ -1,1 +1,0 @@
-import{h as e}from"./index-D7_uUAOT.js";import{Nr as t,Ua as n,ai as r}from"./App-By5L_7mi.js";var i=e(()=>({tab:`reader`}));function a(){i.setState({tab:`reader`}),t.setState({category:`vehicle`}),r.getState().navigate(`settings`)}function o(){n(),a()}export{a as n,i as r,o as t};
