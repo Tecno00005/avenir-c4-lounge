@@ -1,6 +1,0 @@
-import{uc as e}from"./App-BCiRRlty.js";import{g as t,h as n,j as r,m as i}from"./navigation-DomHVrit.js";var a=(e,t=`e`)=>e.length>1?`${e.slice(0,-1).join(`, `)} ${t} ${e[e.length-1]}`:e[0]??``,o=(...e)=>e.filter(Boolean).join(` `),s=(...e)=>e.filter(Boolean).join(`
-`),c={answer:60,detail:90},l=8,u=e=>e.split(`
-`).reduce((e,t,n)=>e+Math.max(1,Math.ceil(t.length/(n===0?c.answer:c.detail))),0);function d(e,t){if(u(e)<l)return s(e,t);let[n,...r]=e.split(`
-`);return s(n,t,...r)}var f=e=>Object.fromEntries(Object.entries(e).map(([e,t])=>[e,async e=>{let n=await t(e);return e.context.driving&&n.show?{...n,show:n.show.split(`
-`).slice(0,4).join(`
-`)}:n}])),p=t=>t>=9950?`${e(t/1e3)} quilômetros`:r(t),m={"rio de janeiro":`o`,guaruja:`o`,recife:`o`,lapa:`a`};function h(e){let t=m[i(e)];return`${t?`n${t}`:`em`} ${e}`}var g=(e,r)=>`${n(h(e))}, ${t(r)}`;function _(e,t){let n=new Date(Math.round(e/36e5)*36e5),r=e=>new Date(e).setHours(0,0,0,0),i=Math.round((r(n.getTime())-r(t))/864e5),a=n.getHours(),o=a===0?`da meia-noite`:a===12?`do meio-dia`:a===1?`da 1h`:`das ${a}h`;return`${i===1&&a>0?`amanhã, `:i>1?`daqui a ${i} dias, `:``}por volta ${o}`}export{g as a,o as c,h as i,p as l,d as n,s as o,f as r,a as s,_ as t};
